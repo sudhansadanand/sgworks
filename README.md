@@ -47,3 +47,6 @@ Run `python -m unittest discover -v` or double-click `RUN_TESTS.bat`. Expected: 
 - core.py, sync.py, workforce.py, attendance.py, dispatch.py, lifecycle.py, followup.py — retained v0.7 engine
 - test_simulator.py, test_web.py — new tests
 - test_*.py — retained engine tests
+
+## Vercel hosted demo
+Deploy the repository on Vercel (framework: Other). The hosted entrypoint uses the same Python engine, replaying a bounded synthetic action journal in an isolated in-memory SQLite database per request. The browser stores the journal locally, not in a shared cloud database. Refresh keeps progress in that browser; Reset demo clears it. Different devices/users have independent simulations. Maximum 200 actions / 128 KB: reset when the limit is reached. The local Windows mode is unchanged. Do not enter real resident or staff data in the hosted demo; no authentication or production integration is present. No paid database service is required.
